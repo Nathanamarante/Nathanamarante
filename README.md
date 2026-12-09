@@ -18,7 +18,7 @@
 ![MSc](https://img.shields.io/badge/MSc%20Bioinformatics-UFMG%20%C2%B7%202026%E2%80%932028-4A90A4?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Belo%20Horizonte-Brazil-16697A?style=for-the-badge)
 [![Lattes](https://img.shields.io/badge/Lattes-CNPq-0A66C2?style=for-the-badge)](http://lattes.cnpq.br/2555353075715959)
-[![ORCID](https://img.shields.io/badge/ORCID-0009-0005-2082-6517-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-2082-6517) -->
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--2082--6517-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-2082-6517) -->
 
 </div>
 
