@@ -2,7 +2,7 @@
 
 <!--
   GitHub profile README — Nathan Bryce Amarante de Sá (@Nathanamarante)
-  Destination: github.com/Nathanamarante/Nathanamarante  (its README.md renders at the top of your profile)
+  Destination: github.com/Nathanamarante/Nathanamarante
 
 -->
 
