@@ -2,7 +2,6 @@
 <!--
   GitHub profile README — Nathan Bryce Amarante de Sá (@Nathanamarante)
   Destination: github.com/Nathanamarante/Nathanamarante
-
 -->
 
 <div align="center">
@@ -42,7 +41,7 @@ Before that, two years of voluntary research at the **Exercise Physiology Labora
 Alongside it, two years of screening and data extraction for a systematic review and meta-analysis on interventions for executive function in children and adolescents. Not credited on the manuscript, but the methodology stuck.
 
 ---
-
+<!-- CONFIRM:
 ### 🩺 Why rare disease
 
 A diagnostic odyssey is a solvable problem we routinely fail to solve. The data is usually already sitting there — an exome, a list of phenotypes, a family history — and the answer is lost inside a candidate list too long for a human to rank by hand.
@@ -50,7 +49,7 @@ A diagnostic odyssey is a solvable problem we routinely fail to solve. The data 
 That is the part I want to work on: taking **HPO** terms and **Phenopackets** from a real case and turning a thousand candidate variants into a shortlist a clinical geneticist can actually read. Then proving the ranking works by running it against published cases where the causal variant is already known, and reporting the cases where it fails as loudly as the ones where it works.
 
 Next to it, and the reason the laboratory years matter: **ACMG/AMP and ClinGen variant interpretation**. Classification is where genomics stops being a file format and becomes a clinical decision — and where the habits of a quality-control routine are worth more than another framework.
-
+-->
 ---
 
 ### 🎯 Next stop
@@ -64,7 +63,7 @@ What I bring is an unusual pairing this early: clinical laboratory literacy on o
 <div align="center">
 
 **Open to junior roles and funded PhD positions · Clinical Genomics · Rare Disease · Variant Interpretation · Reproducible Pipelines**
-Based in Belo Horizonte, Brazil · open to relocation
+Based in Belo Horizonte, Brazil · Open to relocation
 
 </div>
 
@@ -121,8 +120,7 @@ Also: private tutor in English, Biomedical since 2026; volunteer blood typing at
 
 <div align="center"><sub>Also in use: Python, BLAST, NCBI and Ensembl data sources.</sub></div>
 
-<!-- CONFIRM: add a badge only for a tool i use
-      able to claim in the future:
+<!-- CONFIRM: add a badge only for a tool i use, able to claim in the future:
 
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
