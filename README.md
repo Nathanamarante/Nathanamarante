@@ -7,14 +7,14 @@
 
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:1A3A5C,100:2E8B8B&height=180&section=header&text=Nathan%20Bryce%20Amarante%20de%20S%C3%A1&fontSize=34&fontColor=FFFFFF&desc=Biomedical%20scientist%20%E2%86%92%20clinical%20genomics&descSize=17&descAlignY=64&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0c3a56,100:2E8B8B&height=180&section=header&text=Nathan%20Bryce%20Amarante%20de%20S%C3%A1&fontSize=34&fontColor=FFFFFF&desc=Biomedical%20scientist%20%E2%86%92%20clinical%20genomics&descSize=17&descAlignY=64&animation=fadeIn)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3600&pause=700&color=2E8B8B&center=true&vCenter=true&width=860&lines=Biomedical+scientist+who+came+for+the+patient%2C+stayed+for+the+data;From+hospital+analysers+to+the+VCF;If+it+would+not+survive+a+result+release%2C+it+is+not+done)](https://git.io/typing-svg)
 
 ![Open to](https://img.shields.io/badge/Open%20to-Junior%20roles%20%26%20funded%20PhD-2E8B8B?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-Clinical%20Genomics-1A3A5C?style=for-the-badge)
-![Sub-focus](https://img.shields.io/badge/Rare%20Disease%20%7C%20Variant%20Interpretation-11212E?style=for-the-badge)
-
+<!--![Sub-focus](https://img.shields.io/badge/Rare%20Disease%20%7C%20Variant%20Interpretation-11212E?style=for-the-badge)
+-->
 ![MSc](https://img.shields.io/badge/MSc%20Bioinformatics-UFMG%20%C2%B7%202026%E2%80%932028-4A90A4?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Belo%20Horizonte-Brazil-16697A?style=for-the-badge)
 [![Lattes](https://img.shields.io/badge/Lattes-CNPq-0A66C2?style=for-the-badge)](http://lattes.cnpq.br/2555353075715959)
