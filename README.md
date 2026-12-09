@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
   GitHub profile README — Nathan Bryce Amarante de Sá (@Nathanamarante)
