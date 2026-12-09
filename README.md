@@ -10,7 +10,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:1A3A5C,100:2E8B8B&height=180&section=header&text=Nathan%20Bryce%20Amarante%20de%20S%C3%A1&fontSize=34&fontColor=FFFFFF&desc=Biomedical%20scientist%20%E2%86%92%20clinical%20genomics&descSize=17&descAlignY=64&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3600&pause=700&color=2E8B8B&center=true&vCenter=true&width=860&lines=Biomedical+scientist+who+came+for+the+patient%2C+stayed+for+the+data;From+hospital+analysers+to+the+VCF;Rare+disease+%7C+phenotype-driven+variant+prioritisation;If+it+would+not+survive+a+result+release%2C+it+is+not+done)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3600&pause=700&color=2E8B8B&center=true&vCenter=true&width=860&lines=Biomedical+scientist+who+came+for+the+patient%2C+stayed+for+the+data;From+hospital+analysers+to+the+VCF;If+it+would+not+survive+a+result+release%2C+it+is+not+done)](https://git.io/typing-svg)
 
 ![Open to](https://img.shields.io/badge/Open%20to-Junior%20roles%20%26%20funded%20PhD-2E8B8B?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-Clinical%20Genomics-1A3A5C?style=for-the-badge)
@@ -19,7 +19,7 @@
 ![MSc](https://img.shields.io/badge/MSc%20Bioinformatics-UFMG%20%C2%B7%202026%E2%80%932028-4A90A4?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Belo%20Horizonte-Brazil-16697A?style=for-the-badge)
 [![Lattes](https://img.shields.io/badge/Lattes-CNPq-0A66C2?style=for-the-badge)](http://lattes.cnpq.br/2555353075715959)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0000--0000--0000-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-2082-6517) -->
+[![ORCID](https://img.shields.io/badge/ORCID-0009-0005-2082-6517-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-2082-6517) -->
 
 </div>
 
@@ -157,9 +157,11 @@ Also: private tutor in English, Biomedical since 2026; volunteer blood typing at
 
 ### ☕ Off the clock
 
-**Cycling**
-**Reading**
-**Playing Video Games**
+- **Cycling** 🚴🏻‍♂️
+
+- **Reading** 📖
+
+- **Playing Video Games** 🎮
 ---
 
 ### 📬 Connect
@@ -172,7 +174,7 @@ Also: private tutor in English, Biomedical since 2026; volunteer blood typing at
 <!-- CONFIRM: Maybe i put my phone number here?  -->
 </div>
 
-<!-- CONFIRM:  -->
+
 
 <div align="center">
 
@@ -184,7 +186,7 @@ Also: private tutor in English, Biomedical since 2026; volunteer blood typing at
 
 <!--
 ================================================================================
-WHAT I LEFT OUT OF THIS VERSION, MAYBE I USE IN THE FUTURE
+WHAT I LEFT OUT OF THIS VERSION, I CAN USE IN THE FUTURE
 
 
 1. REPOSITORY PIN CARDS (github-readme-stats /api/pin/)
@@ -192,18 +194,18 @@ WHAT I LEFT OUT OF THIS VERSION, MAYBE I USE IN THE FUTURE
    Switch them on per project as each goes public:
    <a href="https://github.com/Nathanamarante/REPO"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nathanamarante&repo=REPO&bg_color=11212E&title_color=2E8B8B&text_color=F5F9FA&icon_color=4A90A4&border_color=1A3A5C" /></a>
 
-2. STAR COUNT BADGES — they would all read for now 0. 
+2. STAR COUNT BADGES — they would all read. 
 
 3. GITHUB STATS CARD, STREAK STATS, TOP LANGUAGES, CONTRIBUTION SNAKE
 
 4. TROPHY SHELF — it awards trophies for commit and follower counts, so it would show near-empty
    tiers.
 
-5. VISITOR COUNTER —
+5. VISITOR COUNTER 
 
-6. STAR HISTORY CHART —
+6. STAR HISTORY CHART 
 
-7. RANDOM DEV QUOTE — 
+7. RANDOM DEV QUOTE 
 
 8. BANNER IMAGE — the reference uses a custom GIF. If i want later want a real banner, 1280x320 is a safe size to use.
 
