@@ -31,7 +31,7 @@
 
 ### 🧬 The human behind the pipeline
 
-**BSc in Biomedical Sciences**, University Center FAMINAS-BH (2022–2026) — highest grade in the class in Biochemistry, Clinical Biochemistry and Physiology.
+**BSc in Biomedical Sciences (Biomedicine)**, University Center FAMINAS-BH (2022–2026) — highest grade in the class in Biochemistry, Clinical Biochemistry and Physiology.
 **MSc in Bioinformatics**, Universidade Federal de Minas Gerais (UFMG) — December 2026 to 2028.
 
 I did not arrive here through a computer science degree. I arrived through research on Exercise Physiology and a hospital laboratory.
@@ -71,27 +71,6 @@ Based in Belo Horizonte, Brazil · Open to relocation
 
 ---
 
-### 🛠️ What I am building
-
-<!--**Phenotype-driven diagnostic prioritisation in rare disease** · ranks candidate variants from HPO terms, using Phenopackets as the case exchange format, evaluated against published cases with known causal variants.
-
-<!--**Virtual prospecting of BDNF-mimetic peptides** · MSc dissertation: molecular docking against TrkB plus blood–brain barrier permeability prediction, built as a reproducible pipeline rather than a folder of scripts.
- -->
-
-**[ResistoMap](https://github.com/Nathanamarante/ResistoMap)** · antimicrobial resistance gene profiling across 716 *Salmonella enterica* genomes from Brazil, with assembly QC and prevalence analysis. Coursework project; a corrected and reworked version is in progress.
-
----
-<!--
-### 🛰️ Current mission: a germline pipeline I can defend
-
-A WGS/WES germline variant calling pipeline — orchestrated with a workflow manager, containerised with pinned versions, tested, and **benchmarked against the Genome in a Bottle reference materials**, reporting recall, precision and F1 by variant type and the stratifications where it does worse.
-
-Not because the world needs another germline pipeline. Because *"I validated my own work against a truth set and published the numbers that were not flattering"* is the one sentence I most want to be able to say in an interview. It is the same discipline as running a control on an analyser before releasing a patient result — I just want it in a repository this time.
-
-Status: in design. It is not linked here yet, and it will not be until it runs end to end.
-
----
- -->
 ### 📋 Where I come from
 
 | Period | What | Where |
@@ -120,6 +99,28 @@ How I got from the clinical laboratory to bioinformatics code, oldest first. The
 
 <sub>The course exercises and the Rosalind solutions stay private: the lecturer did not authorise publishing the course material, and Rosalind asks that solutions are not posted outside the site.</sub>
 
+---
+### 🛠️ What I am building
+
+<!--**Phenotype-driven diagnostic prioritisation in rare disease** · ranks candidate variants from HPO terms, using Phenopackets as the case exchange format, evaluated against published cases with known causal variants.
+
+<!--**Virtual prospecting of BDNF-mimetic peptides** · MSc dissertation: molecular docking against TrkB plus blood–brain barrier permeability prediction, built as a reproducible pipeline rather than a folder of scripts.
+ -->
+
+**[ResistoMap](https://github.com/Nathanamarante/ResistoMap)** · antimicrobial resistance gene profiling across 716 *Salmonella enterica* genomes from Brazil, with assembly QC and prevalence analysis. Coursework project; a corrected and reworked version is in progress.
+
+
+<!--
+### 🛰️ Current mission: a germline pipeline I can defend
+
+A WGS/WES germline variant calling pipeline — orchestrated with a workflow manager, containerised with pinned versions, tested, and **benchmarked against the Genome in a Bottle reference materials**, reporting recall, precision and F1 by variant type and the stratifications where it does worse.
+
+Not because the world needs another germline pipeline. Because *"I validated my own work against a truth set and published the numbers that were not flattering"* is the one sentence I most want to be able to say in an interview. It is the same discipline as running a control on an analyser before releasing a patient result — I just want it in a repository this time.
+
+Status: in design. It is not linked here yet, and it will not be until it runs end to end.
+
+---
+ -->
 
 
 ---
