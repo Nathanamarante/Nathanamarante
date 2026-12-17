@@ -51,9 +51,9 @@ A diagnostic odyssey is a solvable problem we routinely fail to solve. The data 
 That is the part I want to work on: taking **HPO** terms and **Phenopackets** from a real case and turning a thousand candidate variants into a shortlist a clinical geneticist can actually read. Then proving the ranking works by running it against published cases where the causal variant is already known, and reporting the cases where it fails as loudly as the ones where it works.
 
 Next to it, and the reason the laboratory years matter: **ACMG/AMP and ClinGen variant interpretation**. Classification is where genomics stops being a file format and becomes a clinical decision — and where the habits of a quality-control routine are worth more than another framework.
--->
----
 
+---
+-->
 ### 🎯 Next stop
 
 I am looking for **junior roles in clinical genomics and bioinformatics** — diagnostic laboratories, genomics companies, research groups — in Brazil and internationally, and for **funded PhD positions** in clinical, statistical or translational genomics.
@@ -81,7 +81,7 @@ Based in Belo Horizonte, Brazil · Open to relocation
 **[ResistoMap](https://github.com/Nathanamarante/ResistoMap)** · antimicrobial resistance gene profiling across 716 *Salmonella enterica* genomes from Brazil, with assembly QC and prevalence analysis. Coursework project; a corrected and reworked version is in progress.
 
 ---
-
+<!--
 ### 🛰️ Current mission: a germline pipeline I can defend
 
 A WGS/WES germline variant calling pipeline — orchestrated with a workflow manager, containerised with pinned versions, tested, and **benchmarked against the Genome in a Bottle reference materials**, reporting recall, precision and F1 by variant type and the stratifications where it does worse.
@@ -91,7 +91,7 @@ Not because the world needs another germline pipeline. Because *"I validated my 
 Status: in design. It is not linked here yet, and it will not be until it runs end to end.
 
 ---
-
+ -->
 ### 📋 Where I come from
 
 | Period | What | Where |
@@ -107,7 +107,22 @@ Status: in design. It is not linked here yet, and it will not be until it runs e
 Also: private tutor in English, Biomedical since 2026; volunteer blood typing at the UBS Heliópolis health unit; demonstrator at the clinical biochemistry station of the FAMINAS open-day event.
 
 ---
+### 🧭 Learning path
 
+How I got from the clinical laboratory to bioinformatics code, oldest first. The early steps are small on purpose: they are where I started, not what I want to be judged on.
+
+| When | Step | What I practised |
+| --- | --- | --- |
+| Jun 2024 | [Tools for Data Science](https://github.com/Nathanamarante/DataScienceEcosystem), IBM Data Science Professional Certificate (Coursera) | First Python and Jupyter notebook: Markdown cells, simple expressions, the data science tool landscape |
+| Sep – Oct 2026 | Computing Environments, Graduate Program in Bioinformatics, UFMG (non-degree student, before the MSc) | Python for biological data: strings, lists, sets and dictionaries applied to sequences, control flow, FASTA file I/O, regular expressions, exceptions and classes |
+| Oct 2026 | [Rosalind](https://rosalind.info) problems | 13 introductory problems in Python Village and Bioinformatics Stronghold, from reverse complement and GC content to Mendelian probability |
+| Dec 2026 – | MSc in Bioinformatics, UFMG | The projects in **What I am building** and my dissertation project is still being discussed with my advisor. |
+
+<sub>The course exercises and the Rosalind solutions stay private: the lecturer did not authorise publishing the course material, and Rosalind asks that solutions are not posted outside the site.</sub>
+
+
+
+---
 ### 🧰 Stack and daily drivers
 
 <div align="center">
@@ -132,8 +147,6 @@ Also: private tutor in English, Biomedical since 2026; volunteer blood typing at
 ![Nextflow](https://img.shields.io/badge/Nextflow-009688?style=for-the-badge&logo=nextflow&logoColor=white)
 ![samtools](https://img.shields.io/badge/samtools%20%7C%20bcftools-005571?style=for-the-badge)
 -->
-
-**Right now I am:** learning variant interpretation under the ACMG/AMP criteria, rebuilding ResistoMap properly, and working toward the GIAB-benchmarked pipeline above — so that the engineering side of my work is something I can point at rather than describe.
 
 ---
 
