@@ -6,9 +6,9 @@
 
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0c3a56,100:2E8B8B&height=180&section=header&text=Nathan%20Bryce%20Amarante%20de%20S%C3%A1&fontSize=34&fontColor=FFFFFF&desc=Biomedical%20scientist%20%E2%86%92%20clinical%20genomics&descSize=17&descAlignY=64&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0c3a56,100:2E8B8B&height=180&section=header&text=Nathan%20Bryce%20Amarante%20de%20S%C3%A1&fontSize=34&fontColor=FFFFFF&desc=Biomedical%20sciences%20graduate%20%E2%86%92%20clinical%20genomics&descSize=17&descAlignY=64&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3600&pause=700&color=2E8B8B&center=true&vCenter=true&width=860&lines=Biomedical+scientist+who+came+for+the+patient%2C+stayed+for+the+data;From+hospital+analysers+to+the+VCF;If+it+would+not+survive+a+result+release%2C+it+is+not+done)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3600&pause=700&color=2E8B8B&center=true&vCenter=true&width=860&lines=I+came+for+the+patient+and+stayed+for+the+data;From+hospital+analysers+to+the+VCF;If+it+would+not+survive+a+result+release%2C+it+is+not+done)](https://git.io/typing-svg)
 
 ![Open to](https://img.shields.io/badge/Open%20to-Junior%20roles%20%26%20funded%20PhD-2E8B8B?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-Clinical%20Genomics-1A3A5C?style=for-the-badge)
@@ -19,11 +19,10 @@
 [![Lattes](https://img.shields.io/badge/Lattes-CNPq-0A66C2?style=for-the-badge)](http://lattes.cnpq.br/2555353075715959)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--2082--6517-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-2082-6517)
 ![VISITORS](https://komarev.com/ghpvc/?username=Nathanamarante&color=blue&style=flat-square&label=Profile+views)
--->
 
 </div>
 
-> 🧾 **TL;DR:** Biomedical scientist, MSc student in Bioinformatics at UFMG. I spent a year running daily quality control on hospital analysers before I wrote my first pipeline, so my first question about any analysis is not whether it runs — it is whether I would sign off on releasing its result. Heading for phenotype-driven variant prioritisation in rare disease.
+> 🧾 **TL;DR:** Biomedical sciences graduate, MSc student in Bioinformatics at UFMG. I spent a year running daily quality control on hospital analysers before I wrote my first pipeline, so my first question about any analysis is not whether it runs — it is whether I would sign off on releasing its result. Heading for phenotype-driven variant prioritisation in rare disease.
 
 <sub>🇧🇷 Biomédico, mestrando em Bioinformática na UFMG. Português nativo, inglês avançado.</sub>
 
@@ -157,7 +156,7 @@ Status: in design. It is not linked here yet, and it will not be until it runs e
 
 **Highest grade in the class** in Biochemistry, Clinical Biochemistry and Physiology, BSc in Biomedical Sciences.
 
-**First student from a private institution to hold a research fellowship at LAFISE/UFMG.** -->
+**First student from a private institution to hold a research fellowship at LAFISE/UFMG.**
 
 ---
 
@@ -174,7 +173,7 @@ Status: in design. It is not linked here yet, and it will not be until it runs e
 
 - **Reading** 📖
 
-- **Playing Video Games** 🎮
+- **Video games** 🎮
 ---
 
 ### 📬 Connect
