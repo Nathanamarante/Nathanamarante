@@ -106,7 +106,7 @@ How I got from the clinical laboratory to bioinformatics code, oldest first. The
 <!--**Virtual prospecting of BDNF-mimetic peptides** · MSc dissertation: molecular docking against TrkB plus blood–brain barrier permeability prediction, built as a reproducible pipeline rather than a folder of scripts.
  -->
 
-**[ResistoMap](https://github.com/Nathanamarante/ResistoMap)** · antimicrobial resistance gene profiling across 716 *Salmonella enterica* genomes from Brazil, with assembly QC and prevalence analysis. Coursework project; a corrected and reworked version is in progress.
+**[ResistoMap](https://github.com/Nathanamarante/ResistoMap)** · antimicrobial resistance gene profiling across 716 *Salmonella enterica* genomes from Brazil, with assembly QC and prevalence analysis. Coursework project, now discontinued; a rewrite from scratch is planned.
 
 
 <!--
