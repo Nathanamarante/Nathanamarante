@@ -22,7 +22,7 @@
 
 </div>
 
-> 🧾 **TL;DR:** Biomedical sciences graduate, MSc student in Bioinformatics at UFMG. I spent a year running daily quality control on hospital analysers before I wrote my first pipeline, so my first question about any analysis is not whether it runs — it is whether I would sign off on releasing its result. Heading for phenotype-driven variant prioritisation in rare disease.
+> 🧾 **TL;DR:** Biomedical sciences graduate, MSc student in Bioinformatics at UFMG. I spent a year running supervised daily quality control on hospital analysers before I analysed my first genome, so my first question about any analysis is not whether it runs — it is whether I would sign off on releasing its result. Heading for phenotype-driven variant prioritisation in rare disease.
 
 <sub>🇧🇷 Biomédico, mestrando em Bioinformática na UFMG. Português nativo, inglês avançado.</sub>
 
@@ -30,14 +30,14 @@
 
 ### 🧬 The human behind the pipeline
 
-**BSc in Biomedical Sciences (Biomedicine)**, University Center FAMINAS-BH (2022–2026) — highest grade in the class in Biochemistry, Clinical Biochemistry and Physiology.
+**BSc in Biomedical Sciences (Biomedicine)**, FAMINAS-BH University Centre (2022–2026) — highest grade in the class in Biochemistry, Clinical Biochemistry and Physiology.
 **MSc in Bioinformatics**, Universidade Federal de Minas Gerais (UFMG) — December 2026 to 2028.
 
 I did not arrive here through a computer science degree. I arrived through research on Exercise Physiology and a hospital laboratory.
 
-For a year at **RED-8, Hospital Belo Horizonte**, I worked across microbiology, urinalysis, clinical biochemistry and haematology: pre-analytical criteria, sample triage, routine testing, supply traceability, result release monitoring, and daily analytical quality control on the blood typing, haematology and urinalysis analysers. In that building, a wrong number is not a failed assertion in a test suite. It is somebody's result, and someone has to decide whether it goes out.
+For a year at **RED-8, Hospital Belo Horizonte**, I worked across microbiology, urinalysis, clinical biochemistry and haematology: pre-analytical criteria, sample triage, routine testing, supply traceability, result release monitoring, and, under supervision, daily analytical quality control of blood typing and of the haematology and urinalysis analysers. In that building, a wrong number is not a failed assertion in a test suite. It is somebody's result, and someone has to decide whether it goes out.
 
-Before that, two years of voluntary research at the **Exercise Physiology Laboratory (LAFISE/UFMG)** — first on the bench, assisting doctoral students with blood collection, haematology analysers, CRP by immunofluorescence and equipment calibration; then on a **FAPEMIG fellowship**, analysing data from previous studies to identify which variables determine fatigue and final-sprint capacity during a 10 km run in the heat. That was my first real taste of asking a dataset a question that had a wrong answer.
+Before that, two years of undergraduate research at the **Exercise Physiology Laboratory (LAFISE/UFMG)** — first as a volunteer on the bench, assisting doctoral students with blood collection, haematology analysers, CRP by immunofluorescence and equipment calibration; then on a **FAPEMIG fellowship**, analysing data from previous studies to identify which variables determine fatigue and final-sprint capacity during a 10 km run in the heat. That was my first real taste of asking a dataset a question that had a wrong answer.
 
 Alongside it, two years of screening and data extraction for a systematic review and meta-analysis on interventions for executive function in children and adolescents. Not credited on the manuscript, but the methodology stuck.
 
@@ -75,7 +75,7 @@ Based in Belo Horizonte, Brazil · Open to relocation
 | Period | What | Where |
 | --- | --- | --- |
 | 2026 – 2028 | MSc in Bioinformatics | UFMG |
-| 2025 – 2026 | Clinical analysis intern — microbiology, urinalysis, biochemistry, haematology; daily analytical QC | RED-8, Hospital Belo Horizonte |
+| 2025 – 2026 | Clinical analysis intern — microbiology, urinalysis, biochemistry, haematology; daily analytical QC under supervision | RED-8, Hospital Belo Horizonte |
 | 2024 – 2025 | Undergraduate research fellow, FAPEMIG — data analysis of fatigue and sprint capacity in the heat | LAFISE, UFMG |
 | 2023 – 2025 | Systematic review and meta-analysis, executive function in children and adolescents — screening and data extraction | FAMINAS-BH |
 | 2023 – 2024 | Research intern, biochemistry section — collection, analysers, CRP by immunofluorescence, calibration | LAFISE, UFMG |
@@ -94,7 +94,7 @@ How I got from the clinical laboratory to bioinformatics code, oldest first. The
 | Jun 2024 | [Tools for Data Science](https://github.com/Nathanamarante/DataScienceEcosystem), IBM Data Science Professional Certificate (Coursera) | First Python and Jupyter notebook: Markdown cells, simple expressions, the data science tool landscape |
 | Sep – Oct 2026 | Computing Environments, Graduate Program in Bioinformatics, UFMG (non-degree student, before the MSc) | Python for biological data: strings, lists, sets and dictionaries applied to sequences, control flow, FASTA file I/O, regular expressions, exceptions and classes |
 | Oct 2026 | [Rosalind](https://rosalind.info) problems | 13 introductory problems in Python Village and Bioinformatics Stronghold, from reverse complement and GC content to Mendelian probability |
-| Dec 2026 – | MSc in Bioinformatics, UFMG | The projects in **What I am building** and my dissertation project is still being discussed with my advisor. |
+| Dec 2026 – | MSc in Bioinformatics, UFMG | My dissertation project is still being discussed with my advisor. Current projects are in **What I am building**. |
 
 <sub>The course exercises and the Rosalind solutions stay private: the lecturer did not authorise publishing the course material, and Rosalind asks that solutions are not posted outside the site.</sub>
 
@@ -106,7 +106,9 @@ How I got from the clinical laboratory to bioinformatics code, oldest first. The
 <!--**Virtual prospecting of BDNF-mimetic peptides** · MSc dissertation: molecular docking against TrkB plus blood–brain barrier permeability prediction, built as a reproducible pipeline rather than a folder of scripts.
  -->
 
-**[ResistoMap](https://github.com/Nathanamarante/ResistoMap)** · antimicrobial resistance gene profiling across 716 *Salmonella enterica* genomes from Brazil, with assembly QC and prevalence analysis. Coursework project, now discontinued; a rewrite from scratch, ResistoMapBr, is in progress.
+**[ResistoMapBr](https://github.com/Nathanamarante/ResistoMapBr)** · cohort-level antimicrobial resistance genotype profiling of bacterial genome assemblies, designed as a reproducible Nextflow pipeline, with *Salmonella enterica* from Brazil as the first case study. In progress; no code published yet.
+
+**[ResistoMap](https://github.com/Nathanamarante/ResistoMap)** · antimicrobial resistance gene profiling across 716 *Salmonella enterica* genomes from Brazil, with assembly QC and prevalence analysis. Coursework project, now discontinued; ResistoMapBr is its rewrite from scratch.
 
 
 <!--
@@ -156,7 +158,7 @@ Status: in design. It is not linked here yet, and it will not be until it runs e
 
 **Highest grade in the class** in Biochemistry, Clinical Biochemistry and Physiology, BSc in Biomedical Sciences.
 
-**First student from a private institution to hold a research fellowship at LAFISE/UFMG.**
+**First student from a private institution to hold an undergraduate research fellowship at LAFISE/UFMG.**
 
 ---
 
