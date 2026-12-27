@@ -22,7 +22,7 @@
 
 </div>
 
-> 🧾 **TL;DR:** Biomedical sciences graduate, MSc student in Bioinformatics at UFMG. I spent a year running supervised daily quality control on hospital analysers before I analysed my first genome, so my first question about any analysis is not whether it runs — it is whether I would sign off on releasing its result. Heading for phenotype-driven variant prioritisation in rare disease.
+> 🧾 **TL;DR:** Biomedical sciences graduate, MSc student in Bioinformatics at UFMG. I spent a year running supervised daily quality control on hospital analysers before I analysed my first genome, so my first question about any analysis is not whether it runs — it is whether I would sign off on releasing its result. Heading for analysis of genetic variants in admixed populations.
 
 <sub>🇧🇷 Biomédico, mestrando em Bioinformática na UFMG. Português nativo, inglês avançado.</sub>
 
@@ -101,27 +101,9 @@ How I got from the clinical laboratory to bioinformatics code, oldest first. The
 ---
 ### 🛠️ What I am building
 
-<!--**Phenotype-driven diagnostic prioritisation in rare disease** · ranks candidate variants from HPO terms, using Phenopackets as the case exchange format, evaluated against published cases with known causal variants.
-
-<!--**Virtual prospecting of BDNF-mimetic peptides** · MSc dissertation: molecular docking against TrkB plus blood–brain barrier permeability prediction, built as a reproducible pipeline rather than a folder of scripts.
- -->
-
 **[ResistoMapBr](https://github.com/Nathanamarante/ResistoMapBr)** · cohort-level antimicrobial resistance genotype profiling of bacterial genome assemblies, designed as a reproducible Nextflow pipeline, with *Salmonella enterica* from Brazil as the first case study. In progress; no code published yet.
 
 **[ResistoMap](https://github.com/Nathanamarante/ResistoMap)** · antimicrobial resistance gene profiling across 716 *Salmonella enterica* genomes from Brazil, with assembly QC and prevalence analysis. Coursework project, now discontinued; ResistoMapBr is its rewrite from scratch.
-
-
-<!--
-### 🛰️ Current mission: a germline pipeline I can defend
-
-A WGS/WES germline variant calling pipeline — orchestrated with a workflow manager, containerised with pinned versions, tested, and **benchmarked against the Genome in a Bottle reference materials**, reporting recall, precision and F1 by variant type and the stratifications where it does worse.
-
-Not because the world needs another germline pipeline. Because *"I validated my own work against a truth set and published the numbers that were not flattering"* is the one sentence I most want to be able to say in an interview. It is the same discipline as running a control on an analyser before releasing a patient result — I just want it in a repository this time.
-
-Status: in design. It is not linked here yet, and it will not be until it runs end to end.
-
----
- -->
 
 
 ---
