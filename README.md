@@ -165,6 +165,7 @@ How I got from the clinical laboratory to bioinformatics code, oldest first. The
 <div align="center">
 
 [![Email](https://img.shields.io/badge/nathanbryce07%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathanbryce07@gmail.com)
+[![Website](https://img.shields.io/badge/Website-nathanamarante.github.io-2E8B8B?style=for-the-badge)](https://nathanamarante.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathan-bryce)
 [![Lattes](https://img.shields.io/badge/Lattes%20CV-0A66C2?style=for-the-badge)](http://lattes.cnpq.br/2555353075715959)
 <!-- CONFIRM: Maybe i put my phone number here?  -->
