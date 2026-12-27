@@ -101,9 +101,9 @@ How I got from the clinical laboratory to bioinformatics code, oldest first. The
 ---
 ### 🛠️ What I am building
 
-**[ResistoMapBr](https://github.com/Nathanamarante/ResistoMapBr)** · cohort-level antimicrobial resistance genotype profiling of bacterial genome assemblies, designed as a reproducible Nextflow pipeline, with *Salmonella enterica* from Brazil as the first case study. In preparation: the repository holds the plan, and no code yet.
+**[ResistoMapBr](https://github.com/Nathanamarante/ResistoMapBr)** · cohort-level antimicrobial resistance genotype profiling of bacterial genome assemblies, designed as a reproducible Nextflow pipeline, with *Salmonella enterica* from Brazil as the first case study. In progress; no code published yet.
 
-**[ResistoMap](https://github.com/Nathanamarante/ResistoMap)** · antimicrobial resistance gene profiling across 716 *Salmonella enterica* genomes from Brazil, with assembly QC and prevalence analysis. Coursework project, now discontinued; ResistoMapBr, to be developed from scratch, will replace it.
+**[ResistoMap](https://github.com/Nathanamarante/ResistoMap)** · antimicrobial resistance gene profiling across 716 *Salmonella enterica* genomes from Brazil, with assembly QC and prevalence analysis. Coursework project, now discontinued; ResistoMapBr is its rewrite from scratch.
 
 
 ---
